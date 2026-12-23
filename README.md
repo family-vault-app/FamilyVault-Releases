@@ -2,7 +2,7 @@
 
 **A private place on your own PC for your family's passwords and accounts, and a guided estate plan for the people you love.**
 
-Family Vault and Estate Planner is a free Windows app for households. Everything stays on your computer: there is no cloud account, no tracking, and nothing is sent anywhere.
+Family Vault and Estate Planner is a free Windows app for households. Your vault stays on your computer. The app contacts GitHub to check for updates and download files you request.
 
 ## What it does
 
@@ -15,37 +15,34 @@ Family Vault and Estate Planner is a free Windows app for households. Everything
 
 1. Open the [latest release](https://github.com/family-vault-app/FamilyVault-Releases/releases/latest).
 2. Download **FamilyVaultEstatePlanner-Setup-*version*.exe** (the installer).
-   - Prefer not to install? Download the **.zip** instead, and unzip it into a folder you own (for example in your Documents), not into Program Files.
-3. Read the **[User Manual (PDF)](Family-Vault-User-Manual.pdf)**. It walks you through everything with pictures.
+   - The **.zip** is only for a trusted Windows account, such as a separate recovery practice. Its program files are not
+     protected from another person or process using that Windows account, so do not use it as the shared live vault.
+3. Verify the download before opening it. The Getting Started and Setup and Recovery guides come with the app.
 
-You'll need Windows 10 or 11 (64-bit). The app uses Microsoft's free WebView2 runtime, which most PCs already have; if yours doesn't, the installer tells you where to get it.
+You'll need Windows 10 or 11 (64-bit). The app uses Microsoft's free WebView2 runtime, which most PCs already have; if yours doesn't, the installer gets it from Microsoft for you.
 
 ## Installing
 
-1. Run the installer. It installs just for you, so no administrator password is needed.
-2. Windows may show **"Windows protected your PC"**. That's because the app isn't signed by a big publisher. Click **More info**, then **Run anyway**.
+1. Check the file first: compare its SHA-256 fingerprint (see below) with the one the person who gave you the app tells you by phone, text or in person. If they're different, stop.
+2. Run the installer. Windows may show **Windows protected your PC**, as it does for most new apps. If the fingerprint matched, click **More info**, then **Run anyway**. If Windows or your antivirus says the file is harmful, stop and ask that person. Then click **Yes** for administrator approval.
 3. Start **Family Vault and Estate Planner** from the Start menu. A short **Before you start** note explains how the app works. Then you create the first account and print your **recovery code**: keep it with your important papers.
 
 ## Updates
 
-The app checks for new versions by itself once a day. When one is out, the **About** page shows **Update available** with a download link. Run the new installer: your passwords, plans and backups are kept.
+Open **About → Check now**. Choose **Save and verify** for the installer or portable ZIP. Keep the original filename; the app checks that the file is genuine before saving it. Back up and close the app, then run the installer. If checking fails, try later or ask the person who gave you the app.
 
 ## Your information
 
-- Your information is stored encrypted on your own PC, in the app's `data` folder.
+- Your information stays on your own PC, in a private folder of your Windows account. You can also share one family project with other Windows accounts on the same PC. Passwords, account numbers, notes and the text of your estate plan are encrypted.
 - Back it up: the app makes automatic backups, and can also copy them to a USB stick or another folder you choose.
 - Keep your printed recovery code safe. Without it, a forgotten administrator password can't be recovered.
 - This app is a personal organizer. It is not legal, financial or tax advice.
 
-## Checking your download (optional)
+## Checking your download
 
-Each release lists **SHA256SUMS.txt**. To check a file, open PowerShell in your Downloads folder and run:
-
-```powershell
-Get-FileHash .\FamilyVaultEstatePlanner-Setup-1.0.0.exe -Algorithm SHA256
-```
-
-The value should match the one in SHA256SUMS.txt.
+1. Open **Windows PowerShell** from the Start menu.
+2. Type `Get-FileHash` and a space, drag the downloaded file onto the window, and press Enter.
+3. Compare the whole SHA-256 code with the one the person who gave you the app told you. Capital or small letters don't matter. If the codes are different, don't open the file.
 
 ## Licence
 
