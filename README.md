@@ -11,6 +11,19 @@ Family Vault and Estate Planner is a free Windows app for households. Your vault
 - **Prints a binder for your safe.** Print the whole plan, with revision numbers, so a paper copy is ready when it's needed. The app tells you when the printed copy is out of date.
 - **Gives your family a way in.** Emergency contacts can ask for access after a waiting period you choose, and an executor checklist helps work through what needs to be cancelled, transferred or claimed.
 
+## What's new
+
+**Version 1.1.0 (24 December 2026): more of what you save is encrypted**
+
+- Everything you type about an account is now encrypted, including its name, website and user name. So are the amounts in your estate plan.
+- Already using the app? Open **About → Check now** and install the update. Your accounts and plans stay where they are and are converted by themselves.
+- After updating, ask everyone in the family to sign in once and close the app. Then make a new backup, check that it's there, and delete the older ones, also on USB sticks. Older backups still show account names and amounts, but never passwords.
+- Don't go back to version 1.0 afterwards. It can't open the updated project.
+
+**Version 1.0.1 (23 December 2026):** signing out from the Settings page works again.
+
+The [releases page](https://github.com/family-vault-app/FamilyVault-Releases/releases) has the full notes for every version.
+
 ## Download
 
 1. Open the [latest release](https://github.com/family-vault-app/FamilyVault-Releases/releases/latest).
@@ -33,7 +46,7 @@ Open **About → Check now**. Choose **Save and verify** for the installer or po
 
 ## Your information
 
-- Your information stays on your own PC, in a private folder of your Windows account. You can also share one family project with other Windows accounts on the same PC. Passwords, account numbers, notes and the text of your estate plan are encrypted.
+- Your information stays on your own PC, in a private folder of your Windows account. You can also share one family project with other Windows accounts on the same PC. What you save about your accounts is encrypted, and so are the text and amounts of your estate plan.
 - Back it up: the app makes automatic backups, and can also copy them to a USB stick or another folder you choose.
 - Keep your printed recovery code safe. Without it, a forgotten administrator password can't be recovered.
 - This app is a personal organizer. It is not legal, financial or tax advice.
